@@ -22,7 +22,7 @@ export default function Home() {
             </Link>
             {' | '}
             <Link
-              href="https://github.com/devonnuri"
+              href="https://github.com/huiseongy"
               className="underline"
               target="_blank"
             >
